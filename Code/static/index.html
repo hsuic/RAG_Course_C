@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>C 程式設計課即時 Debug 輔助系統</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <h1>C 程式 Debug 助教</h1>
+            <p id="stats">正在讀取教材索引...</p>
+          </div>
+          <div class="mode-switch" role="tablist" aria-label="回覆模式">
+            <button class="active" data-mode="socratic">引導模式</button>
+            <button data-mode="direct">直接提示</button>
+          </div>
+        </header>
+
+        <form id="debug-form" class="grid">
+          <label>
+            目前課程章節
+            <select id="chapter" name="chapter">
+              <option value="1">第 1 章</option>
+              <option value="2">第 2 章</option>
+              <option value="3">第 3 章</option>
+              <option value="4">第 4 章</option>
+              <option value="5" selected>第 5 章</option>
+              <option value="6">第 6 章</option>
+              <option value="7">第 7 章</option>
+              <option value="8">第 8 章</option>
+              <option value="9">第 9 章</option>
+              <option value="10">第 10 章</option>
+            </select>
+          </label>
+          <label class="span">
+            你想問的問題
+            <input id="question" name="question" placeholder="例如：為什麼 scanf 這行一直出錯？" />
+          </label>
+          <label class="span">
+            C 程式碼
+            <textarea id="code" name="code" spellcheck="false">#include &lt;stdio.h&gt;
+int main(void)
+{
+    int score;
+    printf("score: ");
+    scanf("%d", score);
+    printf("%d\n", score);
+    return 0;
+}</textarea>
+          </label>
+          <label class="span">
+            編譯或執行錯誤訊息
+            <textarea id="error" name="error" spellcheck="false">warning C4477: 'scanf' : format string '%d' requires an argument of type 'int *'</textarea>
+          </label>
+          <button class="primary" type="submit">取得協助</button>
+        </form>
+      </section>
+
+      <aside class="answer" aria-live="polite">
+        <h2>助教回覆</h2>
+        <div id="result" class="result empty">填入程式碼與錯誤訊息後，系統會先檢索已教章節教材，再產生回覆。</div>
+      </aside>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

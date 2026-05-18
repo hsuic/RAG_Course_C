@@ -1,0 +1,16 @@
+cd D:\course\AIApplication\codex\CourseC\Code
+powershell -ExecutionPolicy Bypass -File .\start_server.ps1
+
+
+http://127.0.0.1:8000
+
+HIC130
+B13022
+
+
+https://github.com/nfucc/Score.git
+
+	http://140.130.34.14:8001/data/32/11363157-1.owl
+	http://140.130.34.14:8001/data/32/11363157-2.rdf
+
+http://140.130.34.14:8888/JenaFWS/services/respXML/echo?owlURL=http://140.130.34.14:8001/data/32/11363157-1.owl&rdfURL=http://140.130.34.14:8001/data/32/11363157-2.rdf

@@ -1,0 +1,80 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+
+# Logs and runtime output
+*.log
+*.tmp
+*.temp
+*.bak
+*.pid
+
+# Visual Studio / C / C++ build output
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.tlog
+*.lastbuildstate
+*.ilk
+*.pdb
+*.idb
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Generated document artifacts
+~$*.doc
+~$*.docx
+~$*.ppt
+~$*.pptx
